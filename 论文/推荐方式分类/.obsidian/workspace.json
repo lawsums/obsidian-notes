@@ -1,0 +1,326 @@
+{
+  "main": {
+    "id": "508310054f00a9a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "4696daa5c22224ab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc8f3d560d36c8f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "图像处理/扩散模型.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "扩散模型"
+            }
+          },
+          {
+            "id": "a70528f10f296d1c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Temp/git.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "git"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f9fe4eaa9f478e4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "177fa92686b10f84",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "944cd14a7fae27b7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2109367872043c6a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "author",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a5ee81f658b4b66b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 284
+  },
+  "right": {
+    "id": "10b2f2cc90125c33",
+    "type": "split",
+    "children": [
+      {
+        "id": "720402d91614d85f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f33e270113041b3b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dairies/2025-10-05.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-10-05"
+            }
+          },
+          {
+            "id": "7847ce469944fea3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "f1f179bcd3eb2f09",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "7ad080d1a7a76395",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dairies/2025-11-22.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2025-11-22"
+            }
+          },
+          {
+            "id": "5903889d620935a8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "96da7d36b59c0c87",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "62a2ab2074b1cb48",
+            "type": "leaf",
+            "state": {
+              "type": "timer-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "timer-view"
+            }
+          },
+          {
+            "id": "732dc9c3e225ad67",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Dairies/2025-11-22.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for 2025-11-22"
+            }
+          },
+          {
+            "id": "4cb9d123a5756450",
+            "type": "leaf",
+            "state": {
+              "type": "side-panel-control-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "side-panel-control-view"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 313,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "workspaces:管理工作区布局": false,
+      "bases:创建新数据库": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "terminal:Open terminal": false,
+      "slides-extended:Show slide preview": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "open-vscode:VSCode": false,
+      "pomodoro-timer:Toggle timer panel": false,
+      "quickadd:QuickAdd": false,
+      "obsidian-markdown-formatting-assistant-plugin:Open Markdown Formatting Assistant": false,
+      "obsidian-to-anki-plugin:Obsidian_to_Anki - Scan Vault": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "a70528f10f296d1c",
+  "lastOpenFiles": [
+    "Temp/使用git时遇到Failed to connect to github.com port 443 after 21090 ms.md",
+    "Temp/git.md",
+    "Temp/Failed to get UnRev file list.md",
+    "Temp/Tortoise 基础使用方法.md",
+    "Dairies/2025-12-18.md",
+    "Dairies/2025-12-19.md",
+    "Templates/Daily_note_template.md",
+    "Dairies/日记.md",
+    "Leetcode/146. LRU 缓存 - 力扣（LeetCode）.md",
+    "Leetcode/295. 数据流的中位数 - 力扣（LeetCode）.md",
+    "Temp/003_不定期任务.md",
+    "Dairies/2025-12-17.md",
+    "Vocabulary/Words-2025-12.md",
+    "图像处理/扩散模型.md",
+    "图像处理/范围.md",
+    "图像处理/相关任务.md",
+    "图像处理/非空间域的修复.md",
+    "图像处理/相关任务 1.md",
+    "图像处理/扩散模型和以前的模型有什么区别.md",
+    "Temp/大四上考试时间.md",
+    "图像处理/《扩散模型图像编辑》综述.md",
+    "图像处理/去噪概率模型的原理.md",
+    "扩散模型和以前的模型有什么区别.md",
+    "扩散模型.md",
+    "图像处理",
+    "Dairies/实现自动格式化.md",
+    "Dairies/2025-12-16.md",
+    "Pasted image 20251217142042.png",
+    "人工智能对于算法设计的影响-B22020319罗阳.docx",
+    "数据结构/比较版本号.py~",
+    "数据结构/比较版本号.cpp~",
+    "数据结构/比较版本号.cpp",
+    "数据结构/比较版本号.py",
+    "Pasted Image 20251216154647_322.png",
+    "Software",
+    "数据结构/合并区间.cpp~",
+    "数据结构/合并区间.cpp",
+    "掌握 CSMA",
+    "Pasted Image 20251215124908_406.png",
+    "Pasted image 20251209200240.png",
+    "Pasted Image 20251209195802_338.png",
+    "Pasted image 20251208153042.png",
+    "Pasted image 20251126234400.png",
+    "Pasted image 20251126234328.png",
+    "Pasted image 20251126234309.png",
+    "Pasted image 20251126234241.png",
+    "Leetcode/2300. 咒语和药水的成功对数.canvas"
+  ]
+}

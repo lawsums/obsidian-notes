@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"bfa2ff10c912869c","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":"有意思 很有意思"},
+		{"id":"5315b1ad8dc8897d","x":-125,"y":-180,"width":250,"height":60,"type":"text","text":""},
+		{"id":"f30b4e02a0a264d7","x":-160,"y":100,"width":400,"height":400,"type":"file","file":"When.md"}
+	],
+	"edges":[]
+}

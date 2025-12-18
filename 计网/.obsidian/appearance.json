@@ -1,0 +1,11 @@
+{
+  "monospaceFontFamily": "JetBrains Mono NL",
+  "textFontFamily": "JetBrains Mono NL",
+  "cssTheme": "Blue Topaz",
+  "theme": "system",
+  "accentColor": "",
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "slidesStyleNight"
+  ]
+}
